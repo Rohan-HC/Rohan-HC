@@ -123,6 +123,12 @@ A GPT-style LLM built end to end in 11 phases — byte-level BPE, transformer, t
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohan-HC&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%" />
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohan-HC/Rohan-HC/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rohan-HC/Rohan-HC/output/snake.svg" />
+  <img alt="Snake animation of my contribution graph" src="https://raw.githubusercontent.com/Rohan-HC/Rohan-HC/output/snake.svg" width="100%" />
+</picture>
+
 </div>
 
 ---

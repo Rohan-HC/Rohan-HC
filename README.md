@@ -1,35 +1,139 @@
-# Hi, I'm Rohan
+<div align="center">
 
-Early-career software engineer building evaluated AI agents, backend services and cloud infrastructure.
-**Java · Python · Rust · FastAPI · Spring Boot · Kafka · Kubernetes**
+<a href="https://rohan-hc.github.io/">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=1D4ED8&center=true&vCenter=true&width=680&lines=Hi%2C+I%27m+Rohan;Applied+AI+%26+Backend+Engineer;Apache+Camel+Contributor;Building+evaluated+AI+agents" alt="Typing SVG" />
+</a>
 
-[Portfolio](https://rohan-hc.github.io/) · [LinkedIn](https://www.linkedin.com/in/rohanhc) · [Email](mailto:rohanhcedu@gmail.com)
+<p>
+  <a href="https://rohan-hc.github.io/"><img src="https://img.shields.io/badge/Portfolio-rohan--hc.github.io-1D4ED8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/rohanhc"><img src="https://img.shields.io/badge/LinkedIn-rohanhc-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:rohanhcedu@gmail.com"><img src="https://img.shields.io/badge/Email-rohanhcedu@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-## Selected work
+<p>
+  <img src="https://img.shields.io/badge/Apache%20Camel-3%20merged%20PRs-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache Camel" />
+  <img src="https://img.shields.io/badge/MSc%20Advanced%20Computer%20Science-University%20of%20York-1D4ED8?style=for-the-badge&logo=academicons&logoColor=white" alt="MSc Advanced Computer Science, University of York" />
+  <img src="https://img.shields.io/badge/Leeds%2C%20UK-Open%20to%20relocate-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Leeds, UK — open to relocate" />
+</p>
 
-| Project | What it is | Result / demo |
-|---|---|---|
-| [RiskForgeAI](https://github.com/Rohan-HC/RiskForgeAI) | Simulated financial-risk harness for testing AI agents | Unsafe actions 15/30 → 0/30; task completion 10/30 → 30/30; [live demo](https://riskforge-ai.pages.dev/) |
-| [IncidentPilot](https://github.com/Rohan-HC/IncidentPilot) | Local incident-response agent with evidence gates and human approval | 82 automated tests and CI; [case study](https://rohan-hc.github.io/projects/incidentpilot/) |
-| [NASA Mars RAG](https://github.com/Rohan-HC/Nasa-Mars_RAG) | Hybrid BM25 + dense retrieval over NASA papers with ACLs and citations | 94.1% Hit@4 on a 20-case benchmark; [case study](https://rohan-hc.github.io/projects/mars/) |
-| [OrderFlow](https://github.com/Rohan-HC/orderflow) | Spring Boot order API with a Kafka transactional outbox | Testcontainers tests, CI and Kubernetes; [case study](https://rohan-hc.github.io/projects/orderflow/) |
-| [tiny-llm-from-scratch](https://github.com/Rohan-HC/tiny-llm-from-scratch) | GPT-style LLM built end to end in 11 phases | 2,919 tests passing |
+</div>
+
+---
+
+## What I'm building
+
+Early-career software engineer building **evaluated AI agents**, **RAG pipelines** and **event-driven backends** in Java, Python and Rust. I care about systems that can show their evidence: tests, evals, release gates and honest limits.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### RiskForge AI
+Simulated financial-risk harness for testing tool-calling AI agents.
+
+- Unsafe actions **15/30 → 0/30**
+- Task completion **10/30 → 30/30**
+- **104** automated tests
+
+[Repo](https://github.com/Rohan-HC/RiskForgeAI) · [Live demo](https://riskforge-ai.pages.dev/)
+
+</td>
+<td width="50%" valign="top">
+
+### IncidentPilot
+LangGraph incident-response agent with deterministic evidence gates and human approval.
+
+- Restricted tool calls + RAG
+- **82** automated tests and CI
+- [Case study](https://rohan-hc.github.io/projects/incidentpilot/)
+
+[Repo](https://github.com/Rohan-HC/IncidentPilot)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### NASA Mars RAG
+Hybrid BM25 + dense retrieval over NASA papers with ACLs and citations.
+
+- **94.1% Hit@4** on a 20-case benchmark
+- Reciprocal rank fusion
+- [Case study](https://rohan-hc.github.io/projects/mars/)
+
+[Repo](https://github.com/Rohan-HC/Nasa-Mars_RAG)
+
+</td>
+<td width="50%" valign="top">
+
+### OrderFlow
+Spring Boot order API with a Kafka transactional outbox.
+
+- Idempotent consumers, retries, DLQs
+- Testcontainers + Kubernetes
+- [Case study](https://rohan-hc.github.io/projects/orderflow/)
+
+[Repo](https://github.com/Rohan-HC/orderflow)
+
+</td>
+</tr>
+</table>
+
+### tiny-llm-from-scratch
+A GPT-style LLM built end to end in 11 phases — byte-level BPE, transformer, training, LoRA, KV cache, quantization, evals and a guardrailed RAG/tool agent. **2,919 tests passing.** [Repo](https://github.com/Rohan-HC/tiny-llm-from-scratch) · [Case study](https://rohan-hc.github.io/projects/tiny-llm/)
+
+---
 
 ## Merged open-source contributions
 
-- **Apache Camel 4.25.0** — 3 merged PRs adding `application-json` DataType transformers for Jira, Solr and AWS (S3, SQS, EC2): [#32491](https://github.com/apache/camel/pull/32491), [#32493](https://github.com/apache/camel/pull/32493), [#32495](https://github.com/apache/camel/pull/32495). [All merged PRs](https://github.com/apache/camel/pulls?q=is%3Apr+author%3ARohan-HC)
-- **rocketmq-rust** — merged refactor clarifying three one-way handler rejection cases: [#16182](https://github.com/mxsm/rocketmq-rust/pull/16182).
+| Project | What landed | Links |
+|---|---|---|
+| **Apache Camel 4.25.0** | 3 merged PRs adding `application-json` DataType transformers for Jira, Solr and AWS (S3, SQS, EC2), with 96 unit tests and docs | [#32491](https://github.com/apache/camel/pull/32491) · [#32493](https://github.com/apache/camel/pull/32493) · [#32495](https://github.com/apache/camel/pull/32495) · [all PRs](https://github.com/apache/camel/pulls?q=is%3Apr+author%3ARohan-HC) |
+| **rocketmq-rust** | Merged refactor naming the three one-way handler rejection cases in `rocketmq-transport` | [#16182](https://github.com/mxsm/rocketmq-rust/pull/16182) |
 
-## Open PRs in review
+<details>
+<summary><strong>Open PRs in review (3)</strong></summary>
 
 - [foundry-rs/foundry #19756](https://github.com/foundry-rs/foundry/pull/19756) — `feat(cast): infer storage layout from bytecode`
 - [Graphify-Labs/graphify #6310](https://github.com/Graphify-Labs/graphify/pull/6310) — Objective-C protocol literal references
 - [traceopt-ai/traceml #780](https://github.com/traceopt-ai/traceml/pull/780) — DataLoader timing fix
 
-## About the forks
+</details>
 
-Forks in this account are branches used to open pull requests upstream. The merged ones are listed above.
+---
+
+## Tech I build with
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,spring,fastapi,docker,kubernetes,postgres,kafka,redis,azure,aws,git,githubactions,linux&perline=14" alt="Java, Python, Spring, FastAPI, Docker, Kubernetes, PostgreSQL, Kafka, Redis, Azure, AWS, Git, GitHub Actions, Linux" />
+</p>
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Rohan-HC&theme=tokyonight" alt="Profile summary" width="100%" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Rohan-HC&theme=tokyonight" alt="Repos per language" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Rohan-HC&theme=tokyonight" alt="Most commit language" width="49%" />
+
+<img src="https://streak-stats.demolab.com?user=Rohan-HC&theme=tokyonight&hide_border=true" alt="GitHub streak" width="100%" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rohan-HC&theme=tokyo-night&hide_border=true" alt="Activity graph" width="100%" />
+
+</div>
+
+---
 
 ## What I'm looking for
 
-Graduate / early-career software engineering roles in backend, platform or AI engineering (UK).
+Graduate / early-career software engineering roles in **backend, platform or AI engineering** (UK, open to relocate). If you're hiring or just want to talk about agent evaluation, RAG or Apache Camel, email me at [rohanhcedu@gmail.com](mailto:rohanhcedu@gmail.com).
+
+<details>
+<summary><strong>About the forks</strong></summary>
+
+Forks in this account are branches used to open pull requests upstream. The merged ones are listed above.
+
+</details>

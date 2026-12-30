@@ -90,6 +90,8 @@ A GPT-style LLM built end to end in 11 phases — byte-level BPE, transformer, t
 |---|---|---|
 | **Apache Camel 4.25.0** | 3 merged PRs adding `application-json` DataType transformers for Jira, Solr and AWS (S3, SQS, EC2), with 96 unit tests and docs | [#32491](https://github.com/apache/camel/pull/32491) · [#32493](https://github.com/apache/camel/pull/32493) · [#32495](https://github.com/apache/camel/pull/32495) · [all PRs](https://github.com/apache/camel/pulls?q=is%3Apr+author%3ARohan-HC) |
 | **rocketmq-rust** | Merged refactor naming the three one-way handler rejection cases in `rocketmq-transport` | [#16182](https://github.com/mxsm/rocketmq-rust/pull/16182) |
+| **hol-guard** | Fixed OpenCode plugin detection in the scanner: npm-packaged OpenCode plugins are recognised from `package.json` and their manifest preferred over stray Codex manifests; OpenCode scans also run skill-security and MCP analyzer checks | [#11183](https://github.com/hashgraph-online/hol-guard/pull/11183) |
+| **clevis** | Fixed horizontal page overflow in the Next.js app shell (`min-w-0` on `SidebarInset`, positioned jobs-table scroll wrapper) with regression tests | [#2482](https://github.com/nazarli-shabnam/clevis/pull/2482) |
 
 <details>
 <summary><strong>Open PRs in review (3)</strong></summary>

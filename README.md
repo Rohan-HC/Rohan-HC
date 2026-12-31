@@ -98,7 +98,7 @@ A GPT-style LLM built end to end in 11 phases — byte-level BPE, transformer, t
 
 - [foundry-rs/foundry #19756](https://github.com/foundry-rs/foundry/pull/19756) — `feat(cast): infer storage layout from bytecode`
 - [Graphify-Labs/graphify #6310](https://github.com/Graphify-Labs/graphify/pull/6310) — Objective-C protocol literal references
-- [traceopt-ai/traceml #780](https://github.com/traceopt-ai/traceml/pull/780) — DataLoader timing fix
+- [mem0ai/mem0 #8444](https://github.com/mem0ai/mem0/pull/8444) — clear existing SQLite entity links on Memory.reset()
 
 </details>
 

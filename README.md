@@ -18,26 +18,35 @@
 
 </div>
 
+**Early-career software engineer** (MSc Advanced Computer Science, University of York) building **evaluated AI agents**, RAG pipelines and event-driven backends in Java, Python and Rust — systems that show their evidence through tests, evals, release gates and honest limits.
+
 ---
 
-## What I'm building
+## Start here
 
-Early-career software engineer building **evaluated AI agents**, **RAG pipelines** and **event-driven backends** in Java, Python and Rust. I care about systems that can show their evidence: tests, evals, release gates and honest limits.
+### [RiskForge AI](https://github.com/Rohan-HC/RiskForgeAI) · [Live demo](https://riskforge-ai.pages.dev/)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+[![CI](https://github.com/Rohan-HC/RiskForgeAI/actions/workflows/ci.yml/badge.svg)](https://github.com/Rohan-HC/RiskForgeAI/actions/workflows/ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/Rohan-HC/RiskForgeAI/blob/main/LICENSE)
 
-### RiskForge AI
-Simulated financial-risk harness for testing tool-calling AI agents.
+Simulated financial-risk harness for testing tool-calling AI agents. It compares what an agent claims with what actually committed, then traces discrepancies back to tool calls, faults and policy decisions.
 
 - Unsafe actions **15/30 → 0/30**
 - Task completion **10/30 → 30/30**
 - **104** automated tests
 
-[Repo](https://github.com/Rohan-HC/RiskForgeAI) · [Live demo](https://riskforge-ai.pages.dev/)
+Run the demo (coming with v0.2):
 
-</td>
+```bash
+uvx riskforge-ai demo
+```
+
+---
+
+## More projects
+
+<table>
+<tr>
 <td width="50%" valign="top">
 
 ### IncidentPilot
@@ -50,8 +59,6 @@ LangGraph incident-response agent with deterministic evidence gates and human ap
 [Repo](https://github.com/Rohan-HC/IncidentPilot)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### NASA Mars RAG
@@ -64,6 +71,8 @@ Hybrid BM25 + dense retrieval over NASA papers with ACLs and citations.
 [Repo](https://github.com/Rohan-HC/Nasa-Mars_RAG)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### OrderFlow
@@ -76,11 +85,19 @@ Spring Boot order API with a Kafka transactional outbox.
 [Repo](https://github.com/Rohan-HC/orderflow)
 
 </td>
-</tr>
-</table>
+<td width="50%" valign="top">
 
 ### tiny-llm-from-scratch
-A GPT-style LLM built end to end in 11 phases — byte-level BPE, transformer, training, LoRA, KV cache, quantization, evals and a guardrailed RAG/tool agent. **2,919 tests passing.** [Repo](https://github.com/Rohan-HC/tiny-llm-from-scratch) · [Case study](https://rohan-hc.github.io/projects/tiny-llm/)
+A GPT-style LLM built end to end in 11 phases — byte-level BPE, transformer, training, LoRA, KV cache, quantization, evals and a guardrailed RAG/tool agent.
+
+- **2,919 tests passing**
+- [Case study](https://rohan-hc.github.io/projects/tiny-llm/)
+
+[Repo](https://github.com/Rohan-HC/tiny-llm-from-scratch)
+
+</td>
+</tr>
+</table>
 
 ---
 

@@ -35,7 +35,7 @@ Simulated financial-risk harness for testing tool-calling AI agents. It compares
 - Task completion **10/30 → 30/30**
 - **104** automated tests
 
-Run the demo (coming with v0.2):
+Run the demo (published on PyPI as `riskforge-ai` 0.2.1):
 
 ```bash
 uvx riskforge-ai demo
